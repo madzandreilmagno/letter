@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/heart.jpg">
+    <link rel="stylesheet" href="style.css">
+    <title>Monthsary Letter for Her</title>
+</head>
+
+<body>
+    <audio src="assets/The Pretenders - I'll Stand by You (Acoustic Karaoke).mp3" autoplay loop></audio>
+    <div class="container" id="container">
+        <div class="envelope" onclick="openLetter(event)">1
+            <div class="flap"></div>
+        </div>
+        <div class="message">Click the envelope 💌</div>
+
+        <div class="letter" id="letter">
+            <h1>Hello baby :)) </h1>
+            <p>
+                This may seem not the typical way of letter that I gave to you, nag try rako ani aron lahi napud
+                wahahaha.
+
+                Happy, happy birthday to you, my love, moonpie, baby, bb ❤
+            </p>
+            <br>
+            <p>
+                This is the third time I get to celebrate your birthday with you, and I’m so happy to have been with you
+                this long. I wish you many more beautiful and amazing years to come. I hope you achieve all your dreams
+                and goals in life. I wish for you to always be happy and to keep doing the things you love.
+
+                I am always here for you. I promise to make you happy and feel loved every day, and I’ll do my best to
+                make it happen. I love you so much.
+
+                Again, Happy Birthday to you mylove :))
+            </p>
+            <br>
+            <p>
+                -Madz
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const container = document.getElementById("container");
+        const letter = document.getElementById("letter");
+
+        function openLetter(e) {
+            e.stopPropagation();
+            container.classList.add("open");
+        }
+
+        // Click outside to close
+        document.addEventListener("click", function (e) {
+            if (container.classList.contains("open") && !letter.contains(e.target)) {
+                container.classList.remove("open");
+            }
+        });
+
+        // Prevent closing when clicking inside letter
+        letter.addEventListener("click", function (e) {
+            e.stopPropagation();
+        });
+    </script>
+
+</body>
+
+</html>
